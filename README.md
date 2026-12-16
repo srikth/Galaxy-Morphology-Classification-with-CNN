@@ -1,6 +1,4 @@
-Got it! Here’s a **README in the exact style** you like, for **Galaxy Morphology Classification using CNN**:
 
----
 
 # Galaxy Morphology Classification using Convolutional Neural Networks (CNN)
 
@@ -91,7 +89,7 @@ Visualization of Classification Results
 
 The CNN framework demonstrates:
 
-* High accuracy in classifying spiral, elliptical, and irregular galaxies
+* High accuracy in classifying spiral, elliptical, and irregular galaxies like 95%
 * Effective feature extraction from raw galaxy images
 * Reduced human effort in large-scale galaxy surveys
 * Visualizations of learned filters and feature maps for interpretability

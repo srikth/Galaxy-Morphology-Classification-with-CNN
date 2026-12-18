@@ -1,157 +1,82 @@
+# Galaxy Morphology Classification Using CNN
 
+## Overview
 
-# Galaxy Morphology Classification using Convolutional Neural Networks (CNN)
+This project develops a deep learning-based image classification system for identifying galaxy morphological types from astronomical images.
 
-> > Overview
+A Convolutional Neural Network (CNN) is used to extract visual features and classify galaxies according to their morphological characteristics.
 
-Galaxy morphology classification is a fundamental task in astrophysics, aimed at categorizing galaxies into types (e.g., spiral, elliptical, irregular) based on their visual structure. Automated classification using deep learning reduces human bias and accelerates large-scale surveys.
+The project combines computational astrophysics, astronomical image analysis and computer vision.
 
-This project implements a **CNN-based galaxy morphology classifier** that learns features directly from images, enabling accurate categorization of galaxies from astronomical datasets.
+## Objectives
 
-The work combines astrophysical image analysis with modern deep learning techniques to demonstrate data-driven galaxy classification.
+- Develop a CNN-based galaxy image classification model.
+- Identify different galaxy morphological categories.
+- Perform astronomical image preprocessing.
+- Implement individual image prediction.
+- Perform batch testing on multiple galaxy images.
+- Generate prediction confidence scores.
+- Compare predicted labels with actual morphological classifications.
 
----
+## Methodology
 
-> > Objectives
+The classification framework involves:
 
-* Collect and preprocess galaxy image datasets
-* Design and train convolutional neural networks (CNNs) for morphology classification
-* Evaluate model performance on unseen galaxy images
-* Visualize learned features and classification results
-* Demonstrate AI-assisted astrophysical image analysis
+1. Loading astronomical galaxy images.
+2. Preprocessing images for CNN input.
+3. Extracting morphological features using convolutional layers.
+4. Learning galaxy representations through deep learning.
+5. Predicting galaxy morphological categories.
+6. Evaluating predictions using test images.
+7. Visualizing classification results and confidence scores.
 
----
+## Galaxy Categories
 
-> > Background
+The classification system explores morphological categories including:
 
-Traditional galaxy classification relies on visual inspection by astronomers, which is time-consuming and subjective.
+- Smooth, Completely Round
+- Smooth, In-between
+- Disk, Edge-on
+- Disk, Face-on
+- Spiral, Tight
+- Spiral, Medium
+- Spiral, Loose
+- Irregular
 
-Deep learning, especially CNNs, excels in image recognition tasks by automatically learning hierarchical features. Applying CNNs to galaxy images enables scalable and accurate morphology classification, supporting research in galaxy formation and evolution.
+## Experimental Results
 
-This project integrates:
+The model was tested using individual galaxy images and batch image prediction.
 
-* Astronomical Image Datasets
-* Image Preprocessing & Augmentation
-* Convolutional Neural Networks (CNNs)
-* Data-Driven Galaxy Morphology Classification
+Demonstrated results include:
+- Individual image prediction confidence: 90.97%.
+- Batch testing with 8 astronomical images.
+- Successful predictions across multiple morphological categories.
+- Confidence scores displayed for individual predictions.
 
----
+Previously reported overall model accuracy: 95.97%.
 
-> > Technologies & Tools
+## Technologies
 
-* Python
-* NumPy / Pandas
-* PyTorch / TensorFlow
-* OpenCV / PIL
-* Matplotlib / Seaborn
-* Jupyter Notebook
+- Python
+- Convolutional Neural Networks
+- Deep Learning
+- Computer Vision
+- NumPy
+- Matplotlib
+- Astronomical Image Processing
 
----
+## Applications
 
-> . System Architecture
+- Automated galaxy morphology classification.
+- Astronomical image analysis.
+- Large-scale galaxy surveys.
+- Computational astrophysics.
+- Machine learning applications in astronomy.
 
-```text
-Galaxy Image Dataset
-          ↓
-Image Preprocessing & Augmentation
-          ↓
-CNN Model Design
-          ↓
-Model Training & Validation
-          ↓
-Galaxy Morphology Prediction
-          ↓
-Visualization of Classification Results
-```
+## Future Improvements
 
----
-
-> > Methodology
-
-1. **Data Collection**
-   Galaxy images are obtained from datasets such as Galaxy Zoo or SDSS (Sloan Digital Sky Survey).
-
-2. **Image Preprocessing**
-   Images are resized, normalized, and augmented (rotation, flipping, scaling) to improve model generalization.
-
-3. **CNN Model Design**
-   A convolutional neural network with multiple convolution, pooling, and fully connected layers is designed for classification.
-
-4. **Model Training**
-   The network is trained using labeled galaxy images, optimizing cross-entropy loss with stochastic gradient descent or Adam optimizer.
-
-5. **Prediction & Evaluation**
-   The trained CNN predicts galaxy types, and performance is measured using accuracy, confusion matrices, and classification reports.
-
----
-
-> > Results
-
-The CNN framework demonstrates:
-
-* High accuracy in classifying spiral, elliptical, and irregular galaxies like 95%
-* Effective feature extraction from raw galaxy images
-* Reduced human effort in large-scale galaxy surveys
-* Visualizations of learned filters and feature maps for interpretability
-
----
-
-> > Applications
-
-* Automated galaxy morphology classification in astronomical surveys
-* Astrophysical research on galaxy formation and evolution
-* Large-scale image analysis for space telescopes
-* AI-assisted astronomy education and citizen science projects
-* Benchmarking of deep learning methods for image classification
-
----
-
-> > Future Work
-
-* Extend to multi-band images for richer feature learning
-* Incorporate 3D galaxy images or spectral data
-* Experiment with transfer learning using pre-trained CNN models
-* Apply explainable AI techniques for astrophysical interpretability
-* Deploy as a web application for real-time galaxy classification
-
----
-
-> > How to Run
-
-```bash
-pip install numpy pandas torch torchvision matplotlib opencv-python
-python train_galaxy_cnn.py
-```
-
----
-
-> > Key Concepts
-
-* Galaxy Morphology Classification
-* Convolutional Neural Networks (CNNs)
-* Image Preprocessing & Augmentation
-* Supervised Deep Learning
-* Data-Driven Astrophysics
-
----
-
-> > Author
-
-**Srikanth Shanmugam**
-Electronics & Instrumentation Engineer
-AI • Astrophysics • Intelligent Scientific Systems
-
-GitHub: [https://github.com/srikth](https://github.com/srikth)
-LinkedIn: [https://www.linkedin.com/in/srikanth-shanmugam](https://www.linkedin.com/in/srikanth-shanmugam)
-
----
-
-> > References
-
-* Dieleman, S. et al. — Galaxy Zoo: Morphological Classification with Deep Learning
-* Willett, K. W. et al. — Galaxy Zoo Data Release
-* PyTorch Documentation (Deep Learning Library)
-* Chollet, F. — Deep Learning with Python
-* Recent Research on CNNs for Astronomical Image Classification
-
-
+- Expand training using larger astronomical datasets.
+- Evaluate performance using precision, recall and F1-score.
+- Investigate transfer learning architectures.
+- Explore applications to Galaxy Zoo datasets.
+- Develop automated galaxy classification pipelines for large astronomical surveys.
